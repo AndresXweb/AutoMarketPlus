@@ -45,3 +45,26 @@ npm run db:migrate
 npm run test:integration
 docker compose down -v
 ```
+## Pruebas (T6)
+
+Documentacion en docs/t6/
+
+### Unitarias
+npm test
+npx vitest run --coverage
+
+### Integracion BD test
+docker compose up -d --wait
+export DATABASE_URL=postgresql://automarket:automarket@localhost:5433/automarket_test
+npm run db:migrate
+npm run test:integration
+
+### E2E
+cd e2e && pnpm install && pnpm exec playwright install chromium && pnpm test
+
+### Postman
+postman/AutoMarketPlus-T6.postman_collection.json
+
+### Lint
+npm run lint
+npm run typecheck

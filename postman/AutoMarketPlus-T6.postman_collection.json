@@ -1,0 +1,33 @@
+{
+  "info": {
+    "name": "AutoMarketPlus T6",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [{ "key": "baseUrl", "value": "http://localhost:8080" }],
+  "item": [
+    {
+      "name": "Home",
+      "request": { "method": "GET", "url": "{{baseUrl}}/" },
+      "event": [{
+        "listen": "test",
+        "script": { "exec": ["pm.test('Status 200', function(){ pm.response.to.have.status(200); });"] }
+      }]
+    },
+    {
+      "name": "Catalogo",
+      "request": { "method": "GET", "url": "{{baseUrl}}/catalogo" },
+      "event": [{
+        "listen": "test",
+        "script": { "exec": ["pm.test('Status 200', function(){ pm.response.to.have.status(200); });"] }
+      }]
+    },
+    {
+      "name": "Contacto",
+      "request": { "method": "GET", "url": "{{baseUrl}}/contacto" },
+      "event": [{
+        "listen": "test",
+        "script": { "exec": ["pm.test('Status 200', function(){ pm.response.to.have.status(200); });"] }
+      }]
+    }
+  ]
+}

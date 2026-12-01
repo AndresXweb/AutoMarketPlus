@@ -3,14 +3,14 @@
 | ID | Modulo | Tipo | Titulo | Esperado | Estado |
 |----|--------|------|--------|----------|--------|
 | TC01 | Auth | + | Login valido | Sesion activa | PEND |
-| TC02 | Auth | - | Login pass incorrecta | Error sin sesion | PEND |
+| TC02 | Auth | - | Login pass incorrecta | Error sin sesion | OK |
 | TC03 | Auth | - | Login email vacio | Error validacion | PEND |
 | TC04 | Auth | + | Registro nuevo | Usuario creado | PEND |
 | TC05 | Auth | - | Email duplicado | Error | PEND |
-| TC06 | Vehiculos | + | Listar activos | Solo activos | PEND |
+| TC06 | Vehiculos | + | Listar activos | Solo activos | OK |
 | TC07 | Vehiculos | + | Crear autenticado | Creado | PEND |
 | TC08 | Vehiculos | - | Crear sin titulo | Error Zod | PEND |
-| TC09 | Vehiculos | - | Crear sin sesion | Redirect login | PEND |
+| TC09 | Vehiculos | - | Crear sin sesion | Redirect login | OK |
 | TC10 | Vehiculos | + | Pausar propio | status pausado | PEND |
 | TC11 | Vehiculos | - | Pausar ajeno | Error | PEND |
 | TC12 | Ofertas | + | Oferta valida | pendiente | PEND |
@@ -21,10 +21,10 @@
 | TC17 | Admin | - | Cliente en admin | Bloqueo | PEND |
 | TC18 | Admin | + | Rechazar con nota | rechazado | PEND |
 | TC19 | Admin | - | Rechazar sin nota | Error | PEND |
-| TC20 | Contacto | + | Contacto valido | ok | PEND |
+| TC20 | Contacto | + | Contacto valido | ok | OK |
 | TC21 | Contacto | - | Email invalido | Error | PEND |
 | TC22 | Perfil | + | Actualizar perfil | ok | PEND |
-| TC23 | E2E | + | Smoke home | UI carga | PEND |
-| TC24 | E2E | - | Publicar sin sesion | Redirect login | PEND |
+| TC23 | E2E | + | Smoke home | UI carga | OK |
+| TC24 | E2E | - | Publicar sin sesion | Redirect login | OK |
 
 Automatizados: TC09/TC24 e2e publicar-sin-sesion; TC23 smoke; TC02 login-error; TC06 catalogo; TC20 contacto.

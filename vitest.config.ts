@@ -10,6 +10,7 @@ export default defineConfig({
     globals: true,
     setupFiles: ['./src/test/setup.ts'],
     include: ['src/**/*.{test,spec}.{ts,tsx}'],
+    pool: "threads",   // ← evita el crash de forks/undici en CI
     exclude: [
       'src/lib/app-data/app-data.test.ts',
       'src/lib/auth/gate-identity.test.ts',

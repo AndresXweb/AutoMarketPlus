@@ -75,6 +75,9 @@ jobs:
           cache: npm
       - run: npm ci --legacy-peer-deps
       - run: npm run db:migrate
+      - name: Install e2e deps
+        run: npm install
+        working-directory: e2e
       - name: Start app
         run: npm run dev > app.log 2>&1 &
       - name: Wait for app

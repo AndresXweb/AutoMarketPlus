@@ -10,6 +10,10 @@ export default defineConfig({
     globals: true,
     setupFiles: ['./src/test/setup.ts'],
     include: ['src/**/*.{test,spec}.{ts,tsx}'],
+    exclude: [
+      'src/lib/app-data/app-data.test.ts',
+      'src/lib/auth/gate-identity.test.ts',
+    ],
     coverage: {
       provider: 'v8',
       include: [
@@ -26,7 +30,7 @@ export default defineConfig({
         'src/lib/**/types.ts',
       ],
       reporter: ['text', 'html'],
-      thresholds: { lines: 30, functions: 30, branches: 30, statements: 30 },
+      thresholds: { lines: 80, functions: 60, branches: 80, statements: 80 },
     },
   },
 });

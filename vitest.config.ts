@@ -12,8 +12,6 @@ export default defineConfig({
     include: ['src/**/*.{test,spec}.{ts,tsx}'],
     exclude: [
       'node_modules',
-      'src/lib/auth/gate-identity.test.ts',
-      'src/lib/app-data/app-data.test.ts',
     ],
     coverage: {
       provider: 'v8',

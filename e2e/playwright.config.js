@@ -10,11 +10,11 @@ export default defineConfig({
     trace: 'on-first-retry',
   },
   projects: [{ name: 'chromium', use: { ...devices['Desktop Chrome'] } }],
- webServer: {
+  webServer: {
   command: 'npm run dev',
   cwd: '..',
   url: 'http://localhost:8080',
-  reuseExistingServer: !process.env.CI,   // ← clave: false en CI
+  reuseExistingServer: !process.env.CI,
   timeout: 120_000,
   env: {
     DATABASE_URL: process.env.DATABASE_URL,

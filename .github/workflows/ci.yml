@@ -125,6 +125,7 @@ jobs:
         working-directory: e2e
         run: pnpm test
         env:
+          CI: true
           DATABASE_URL: postgresql://automarket:automarket@localhost:5433/automarket_test
           BETTER_AUTH_SECRET: ci-secret-for-tests-only-min-32-characters-long
           BETTER_AUTH_URL: http://localhost:8080

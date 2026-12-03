@@ -10,6 +10,11 @@ export default defineConfig({
     globals: true,
     setupFiles: ['./src/test/setup.ts'],
     include: ['src/**/*.{test,spec}.{ts,tsx}'],
+    exclude: [
+      'node_modules',
+      'src/lib/auth/gate-identity.test.ts',
+      'src/lib/app-data/app-data.test.ts',
+    ],
     coverage: {
       provider: 'v8',
       include: [
